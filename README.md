@@ -91,6 +91,7 @@ Web design is the practice of crafting visually engaging, usable, and accessible
 - [Sketch](https://www.sketch.com/) – Vector-based design tool for macOS.
 - [Adobe XD](https://www.adobe.com/products/xd.html) – UI/UX design and prototyping.
 - [Penpot](https://penpot.app/) – Open-source design and prototyping platform.
+- [Kite](https://kite.new/) – Collaborative interface design tool where AI agents and designers edit the same file, with export to HTML, React and Tailwind.
 
 ## Web Design Frameworks
 
