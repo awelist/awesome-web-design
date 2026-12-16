@@ -64,7 +64,7 @@ Web design is the practice of crafting visually engaging, usable, and accessible
 
 - [UI Patterns](https://ui-patterns.com/) – Common design patterns for web UIs.
 - [Figma Community](https://www.figma.com/community) – UI kits, templates, and components.
-- 
+-  [File For Freelance](https://freedl.pages.dev/) – Free downloads of design elements, templates, freeware and source code (some premium items).
 - [Streamline](https://www.streamlinehq.com/) – Icon sets, illustrations, and UI elements.
 
 ## UX Design
@@ -134,4 +134,3 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 ## License
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
-- 
