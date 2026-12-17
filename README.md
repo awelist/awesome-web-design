@@ -59,6 +59,7 @@ Web design is the practice of crafting visually engaging, usable, and accessible
 - [WebAIM](https://webaim.org/) – Web accessibility resources and tools.
 - [Deque University](https://dequeuniversity.com/) – Accessibility courses and guides.
 - [A11Y Style Guide](https://a11y-style-guide.com/style-guide/) – Checklist and examples for accessible UI components.
+- [SpokesX Video Caption & Safe-Zone Checker](https://www.spokesx.com/tools/short-form-video-caption-pacing-checker) — Free browser tool for checking HTML5 WebVTT/SRT caption readability (CPL/CPS) and 9:16 mobile safe-zone clearance.
 
 ## UI Design
 
