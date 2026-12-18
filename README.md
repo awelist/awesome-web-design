@@ -92,6 +92,7 @@ Web design is the practice of crafting visually engaging, usable, and accessible
 - [Sketch](https://www.sketch.com/) – Vector-based design tool for macOS.
 - [Adobe XD](https://www.adobe.com/products/xd.html) – UI/UX design and prototyping.
 - [Penpot](https://penpot.app/) – Open-source design and prototyping platform.
+- [Qiayan CSS Border Radius Generator](https://tools.qiayanai.com/tools/css-border-radius-generator/) – Set all four corner radii in pixels or percent and copy one CSS border-radius declaration.
 
 ## Web Design Frameworks
 
