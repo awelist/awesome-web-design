@@ -79,6 +79,7 @@ Web design is the practice of crafting visually engaging, usable, and accessible
 - [Awwwards](https://www.awwwards.com/) – Award-winning website designs and trends.
 - [Land-book](https://land-book.com/) – Curated landing page inspiration.
 - [Refto Explore](https://refto.one/explore) – Free curated gallery of real website designs (landing pages, portfolios, SaaS sites) with DESIGN.md collections.
+- [Design Details](https://designdetails.io/) – Hand-picked library of real website designs, with full-page captures, individual sections, and fonts and colours measured from the live pages.
 
 ## Design Systems
 
