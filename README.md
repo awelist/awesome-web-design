@@ -79,6 +79,7 @@ Web design is the practice of crafting visually engaging, usable, and accessible
 - [Awwwards](https://www.awwwards.com/) – Award-winning website designs and trends.
 - [Land-book](https://land-book.com/) – Curated landing page inspiration.
 - [Refto Explore](https://refto.one/explore) – Free curated gallery of real website designs (landing pages, portfolios, SaaS sites) with DESIGN.md collections.
+- [Motion Palette](https://motionsites.tech/) – Gallery of animated website and landing page samples with live demos and the prompts used to build them with Claude Code and Codex; most prompts are free, some are paid.
 
 ## Design Systems
 
