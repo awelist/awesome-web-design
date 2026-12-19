@@ -92,6 +92,7 @@ Web design is the practice of crafting visually engaging, usable, and accessible
 - [Sketch](https://www.sketch.com/) – Vector-based design tool for macOS.
 - [Adobe XD](https://www.adobe.com/products/xd.html) – UI/UX design and prototyping.
 - [Penpot](https://penpot.app/) – Open-source design and prototyping platform.
+- [SnapShrink](https://snapshrink-tools.pages.dev/) – Browser image toolkit that compresses, resizes, crops and converts up to 60 images at once (WebP, JPEG, PNG) without uploading.
 
 ## Web Design Frameworks
 
