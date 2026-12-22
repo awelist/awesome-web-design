@@ -85,6 +85,7 @@ Web design is the practice of crafting visually engaging, usable, and accessible
 - [Material Design](https://material.io/design) – Google’s official design system.
 - [Carbon Design System](https://carbondesignsystem.com/) – IBM’s open-source system.
 - [Lightning Design System](https://www.lightningdesignsystem.com/) – Salesforce’s design guidelines.
+- [Overprint](https://github.com/vincentkoc/overprint) – Typography, tables and charts for data-rich interfaces in HTML, CSS and SolidJS.
 
 ## Prototyping & Tools
 
