@@ -41,6 +41,7 @@ Web design is the practice of crafting visually engaging, usable, and accessible
 - [Google Fonts](https://fonts.google.com/) – Free and open-source font library.
 - [Fontjoy](https://fontjoy.com/) – Font pairing generator using AI.
 - [Type Scale](https://type-scale.com/) – Visual type scale calculator.
+- [Free Bubble Letters](https://freebubbleletters.org/) – Free browser-based bubble letter generator and printable outline lettering PDF creator.
 
 ## Color
 
