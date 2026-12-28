@@ -41,6 +41,7 @@ Web design is the practice of crafting visually engaging, usable, and accessible
 - [Google Fonts](https://fonts.google.com/) – Free and open-source font library.
 - [Fontjoy](https://fontjoy.com/) – Font pairing generator using AI.
 - [Type Scale](https://type-scale.com/) – Visual type scale calculator.
+- [WarpImage Text Warper](https://warpimage.com/text-warper) – Free browser-based tool to curve, arch, wave, and warp typography into transparent PNG or vector SVG.
 
 ## Color
 
